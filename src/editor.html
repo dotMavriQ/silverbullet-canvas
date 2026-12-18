@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style id="sb-theme"></style>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world"><svg id="edges" width="1" height="1"></svg><div id="nodes"></div></div>
+  <div id="marquee"></div>
+</div>
+<div id="toolbar">
+  <button id="b-card" class="edit" title="New card (or double-click the board)">+ Card</button>
+  <button id="b-page" class="edit" title="Show a page or document">📄 Page</button>
+  <button id="b-image" class="edit" title="Add an image (or paste / drop one)">🖼 Image</button>
+  <button id="b-link" class="edit" title="Add a web link">🔗 Link</button>
+  <button id="b-group" class="edit" title="Group (around the selection)">▢ Group</button>
+  <span class="sep edit"></span>
+  <span id="colors" class="edit"></span>
+  <button id="del" class="edit" title="Delete selection (Del)">🗑</button>
+  <button id="undo" class="edit" title="Undo (Ctrl+Z)">↶</button>
+  <button id="redo" class="edit" title="Redo (Ctrl+Shift+Z)">↷</button>
+</div>
+<div id="zoom"><button id="z-in" title="Zoom in">+</button><button id="z-out" title="Zoom out">−</button><button id="z-fit" title="Fit everything">⤢</button></div>
+<div id="status"></div>
+<div id="error"></div>
+<input id="file" type="file" accept="image/*" multiple hidden>
+<script>/*JS*/</script>
+</body>
+</html>

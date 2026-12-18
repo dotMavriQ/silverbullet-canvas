@@ -1,0 +1,23 @@
+silverbullet-canvas bundles the following third-party software in
+Library/dotmavriq/canvas-imgpress-worker.js and the canvas-*.wasm files:
+
+- jSquash (@jsquash/webp, @jsquash/png, @jsquash/oxipng)
+  https://github.com/jamsinclair/jSquash
+  Apache License 2.0. Based on Squoosh by Google (Apache License 2.0).
+
+- libwebp (compiled to WebAssembly inside @jsquash/webp)
+  https://chromium.googlesource.com/webm/libwebp
+  BSD 3-Clause License, Copyright (c) Google Inc.
+
+- oxipng (compiled to WebAssembly inside @jsquash/oxipng)
+  https://github.com/shssoichiro/oxipng
+  MIT License.
+
+- wasm-feature-detect
+  https://github.com/GoogleChromeLabs/wasm-feature-detect
+  Apache License 2.0, Copyright Google LLC.
+
+canvas-editor.plug.js includes parts of the SilverBullet plug API
+(https://github.com/silverbulletmd/silverbullet), MIT License.
+
+The full Apache License 2.0 text: https://www.apache.org/licenses/LICENSE-2.0

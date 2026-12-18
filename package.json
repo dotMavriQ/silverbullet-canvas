@@ -1,0 +1,23 @@
+{
+  "name": "silverbullet-canvas",
+  "version": "0.1.0-alpha",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@jsquash/oxipng": "^2.3.0",
+    "@jsquash/png": "^3.1.1",
+    "@jsquash/webp": "^1.5.0",
+    "@silverbulletmd/silverbullet": "^3.0.0",
+    "esbuild": "^0.28.2"
+  },
+  "description": "Obsidian-style canvases (JSON Canvas 1.0) for SilverBullet",
+  "license": "MIT",
+  "author": "dotMavriQ",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dotMavriQ/silverbullet-canvas.git"
+  }
+}

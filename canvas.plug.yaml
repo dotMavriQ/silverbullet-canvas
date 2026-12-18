@@ -1,0 +1,15 @@
+name: canvas-editor
+functions:
+  canvasEditor:
+    path: ./canvas.ts:editor
+    editor: ["canvas"]
+  newCanvasHere:
+    path: ./canvas.ts:newCanvasHere
+    command:
+      name: "Canvas: New canvas here"
+      icon: layout-dashboard
+  newCanvasSlash:
+    path: ./canvas.ts:newCanvasSlash
+    slashCommand:
+      name: canvas
+      description: "Create a canvas next to this page and link it here"
