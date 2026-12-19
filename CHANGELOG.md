@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Docs: how to add a "New canvas" button to the top bar.
+
 ## 0.1.0-alpha (2026-12-18)
 
 First public version. Early alpha: it works for me every day, but expect rough edges.

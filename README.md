@@ -48,6 +48,20 @@ config.set("canvasCompressImages", false)     -- leave images pasted into pages 
 config.set("canvasTreeIcon", "paint-roller")  -- sidebar icon for new canvases (any icon name); off by default
 ```
 
+### A "New canvas" button in the top bar
+
+Add this to a `space-lua` block in your `CONFIG` page (or any page), then run **System: Reload**:
+
+```lua
+actionButton.define {
+  icon = "paint-roller",
+  description = "New canvas here",
+  command = "Canvas: New canvas here",
+}
+```
+
+It asks for a name, already filled in with the folder you're in.
+
 ## Theming
 
 The canvas picks up your SilverBullet theme's colours and font, light or dark. Your theme's CSS is also applied inside the canvas, so you can style it directly, for example:
@@ -62,7 +76,7 @@ The canvas picks up your SilverBullet theme's colours and font, light or dark. Y
 - The markdown in cards is a small subset (headings, emphasis, lists, tasks, quotes, code, tables, links, `[[wiki links]]`), not SilverBullet's full renderer.
 - Page cards show a read-only preview; click the title to open the page.
 - Links to pages inside canvases don't show up in SilverBullet's backlinks yet.
-- The sidebar's ⋯ menu can't get a "New canvas" item (SilverBullet doesn't allow adding to it), so use the command or `/canvas`.
+- The sidebar's ⋯ menu can't get a "New canvas" item (SilverBullet doesn't allow adding to it), so use the command, `/canvas` or [a top-bar button](#a-new-canvas-button-in-the-top-bar).
 
 ## File format
 

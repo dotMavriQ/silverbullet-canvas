@@ -41,6 +41,15 @@ config.set("canvasCompressImages", false)      -- don't touch images pasted into
 config.set("canvasTreeIcon", "paint-roller")   -- give new canvases this sidebar icon (any icon name); off by default
 ```
 
+For a "New canvas" button in the top bar, put this in a space-lua block of your own (it asks for a name, already filled in with the folder you're in):
+```lua
+actionButton.define {
+  icon = "paint-roller",
+  description = "New canvas here",
+  command = "Canvas: New canvas here",
+}
+```
+
 ```space-lua
 -- boot: true
 config.define("canvasCompressImages", {
